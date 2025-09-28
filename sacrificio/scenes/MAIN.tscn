@@ -1,0 +1,39 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" uid="uid://ckom4tf3gecqv" path="res://scripts/MAIN.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/Llama.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/Amigo.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/Enemigo.tscn" id="4"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1")
+
+[node name="Player" parent="." instance=ExtResource("2")]
+
+[node name="Friend" parent="." instance=ExtResource("3")]
+position = Vector2(200, 150)
+
+[node name="Friend2" parent="." instance=ExtResource("3")]
+position = Vector2(-150, -100)
+
+[node name="Enemy" parent="." instance=ExtResource("4")]
+position = Vector2(300, -200)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+[node name="EnergyBar" type="ProgressBar" parent="CanvasLayer"]
+anchor_right = 1.0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = -20.0
+offset_bottom = 40.0
+
+[node name="ScoreLabel" type="Label" parent="CanvasLayer"]
+offset_left = 20.0
+offset_top = 50.0
+text = "Puntos: 0"
+
+[node name="GameOverLabel" type="Label" parent="CanvasLayer"]
+offset_left = 200.0
+offset_top = 200.0
+text = "GAME OVER - Presiona R"
+visible = false

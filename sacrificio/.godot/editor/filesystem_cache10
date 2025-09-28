@@ -1,0 +1,31 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1759062030
+main.gd::GDScript::1645199924819129105::1759053426::0::1::::<>Node2D<><>0<>0<><>::
+main.tscn::PackedScene::-1::1759053426::0::1::::<><><>0<>0<><>::res://main.gd<>res://player/Player.tscn
+::res://enemy/::1759035558
+Enemy.gd::GDScript::1070303660550464320::1759053426::0::1::::<>Area2D<><>0<>0<><>::
+Enemy.tscn::PackedScene::-1::1759053426::0::1::::<><><>0<>0<><>::res://enemy/Enemy.gd
+::res://player/::1759035558
+Player.gd::GDScript::117222179422003658::1759053426::0::1::::<>CharacterBody2D<><>0<>0<><>::
+Player.tscn::PackedScene::-1::1759053426::0::1::::<><><>0<>0<><>::res://player/Player.gd
+::res://sacrificio/::1759029685
+::res://scenes/::1759031452
+Amigo.tscn::PackedScene::-1::1759029938::0::1::::<><><>0<>0<><>::uid://b422qbcfks271::::res://scripts/Amigo.gd
+Enemigo.tscn::PackedScene::-1::1759030066::0::1::::<><><>0<>0<><>::uid://bph1ubf8ufaa1::::res://scripts/Enemigo.gd
+Friend.tscn::PackedScene::6116077615169280227::1759031452::0::1::::<><><>0<>0<><>::uid://2q1qmrpmy7ol::::res://scripts/Llama.gd
+gota de agua.png::CompressedTexture2D::7407243380584896546::1759023428::1759031387::1::::<><><>0<>0<>614857af041b6321a02a9e808b9499a6<>res://.godot/imported/gota de agua.png-713c5dcaa8c99950f8303f2093de3008.ctex::
+Llama.tscn::PackedScene::-1::1759030080::0::1::::<><><>0<>0<><>::uid://2q1qmrpmy7ol::::res://scripts/Llama.gd
+MAIN.tscn::PackedScene::-1::1759030026::0::1::::<><><>0<>0<><>::uid://ckom4tf3gecqv::::res://scripts/MAIN.gd<>res://scenes/Llama.tscn<>res://scenes/Amigo.tscn<>res://scenes/Enemigo.tscn
+pulpo.png::CompressedTexture2D::3732697923025198311::1759020786::1759031387::1::::<><><>0<>0<>6d39b956056a207bb646c0f7b64f592e<>res://.godot/imported/pulpo.png-cea90ef7b9c533f8d427285a7116e9b7.ctex::
+tiburon.png::CompressedTexture2D::6530453272465823762::1759020801::1759031387::1::::<><><>0<>0<>25461f37cd0b251e1308ccee27b05896<>res://.godot/imported/tiburon.png-b883e4b7d9f38c37e3844597f3dd1da1.ctex::
+yeti_sin_fondo_preciso.png::CompressedTexture2D::7066145729646955889::1759021035::1759031388::1::::<><><>0<>0<>a5c058944d0897f80f97476e709078ba<>res://.godot/imported/yeti_sin_fondo_preciso.png-90eff4e86e02c782c904d627fc71cde9.ctex::
+::res://scripts/::1759031406
+Amigo.gd::GDScript::4479303335917066262::1759030720::0::1::::<>RefCounted<><>0<>0<><>::
+Enemigo.gd::GDScript::3455318402005695714::1759026027::0::1::::<>Node2D<><>0<>0<><>::
+friend.gd::GDScript::7522127445746407314::1759030502::0::1::::<>RefCounted<><>0<>0<><>::
+gota de agua.png::CompressedTexture2D::9134315141033196969::1759023428::1759031405::1::::<><><>0<>0<>9c1946008de83f48046925c30423e2ea<>res://.godot/imported/gota de agua.png-8a5b7a4e20b421d21c706d16a007c273.ctex::
+Llama.gd::GDScript::1929736694046662151::1759031120::0::1::::<>Node2D<><>0<>0<><>::
+MAIN.gd::GDScript::5504412491207847165::1759042716::0::1::::<>Node2D<><>0<>0<><>::
+pulpo.png::CompressedTexture2D::2171070188030239358::1759020786::1759031405::1::::<><><>0<>0<>3ac893ea94e3e7112970167b895ee43b<>res://.godot/imported/pulpo.png-a4dbdedece8f27730608a33c393a1f78.ctex::
+tiburon.png::CompressedTexture2D::3118380984073402440::1759020801::1759031405::1::::<><><>0<>0<>e72f2ba46fd0586c5b9ed98daa692b55<>res://.godot/imported/tiburon.png-684dc2172f09411d103c1d2c11df7cf3.ctex::
+yeti_sin_fondo_preciso.png::CompressedTexture2D::4116546212525997301::1759021035::1759031406::1::::<><><>0<>0<>c2aa0c25ca6f77334e7ccd6f3414f9ab<>res://.godot/imported/yeti_sin_fondo_preciso.png-50247beeb1ddfc69fbcd3d1dbbe20dbb.ctex::
